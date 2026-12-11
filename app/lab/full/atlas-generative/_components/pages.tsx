@@ -264,8 +264,8 @@ export function PortfolioHome({ locale }: { locale: Locale }) {
           <p>
             {text(
               locale,
-              "I organize complex workflows into software people can understand and use.",
-              "複雑な業務を整理し、使う人にわかるソフトウェアを作ります。",
+              "I build web products, data pipelines and AI-assisted tools that make business workflows easier to run.",
+              "Webプロダクト、データ連携、AIを活用した業務ツールを作り、仕事の流れを回しやすくしています。",
             )}
           </p>
           <p className={styles.identity}>{profile.current[locale]}</p>
@@ -668,8 +668,8 @@ export function PortfolioCaseStudy({
               <p>
                 {text(
                   locale,
-                  "The drawing above explains the responsibilities and the handoff between stages. It is an illustrative reconstruction from the reviewed project description.",
-                  "上の構成図で、各段階の役割と受け渡しを確認できます。確認済みのプロジェクト説明をもとに描いた概念図です。",
+                  "The drawing above shows how each stage hands the work to the next.",
+                  "上の図は、各段階が次の段階へ仕事を渡す様子を示しています。",
                 )}
               </p>
             </article>
@@ -761,8 +761,15 @@ export function PortfolioAbout({ locale }: { locale: Locale }) {
         <p>
           {text(
             locale,
-            "I’m Kento, an AI Engineer in Tokyo. I enjoy making the relationships between people, interfaces and services easier to understand.",
-            "東京で働くAIエンジニア、飯塚健杜です。使う人、画面、サービスの関係を整理し、わかりやすい仕組みを作ることが好きです。",
+            "I’m an AI Engineer. I build web products, data pipelines and AI-assisted tools that make business workflows easier to run.",
+            "AIエンジニアの飯塚健杜です。Webプロダクト、データ連携、AIを活用した業務ツールを作り、仕事の流れを回しやすくしています。",
+          )}
+        </p>
+        <p>
+          {text(
+            locale,
+            "Based in Tokyo, open to relocating.",
+            "東京在住です。転居を伴う勤務も歓迎します。",
           )}
         </p>
       </header>
@@ -1147,8 +1154,8 @@ export function PortfolioContact({
           <p>
             {text(
               locale,
-              "Based in Tokyo, Japan. Availability, working-language preferences and engagement terms can be discussed in your message.",
-              "東京を拠点に活動しています。対応可能な時期、使用言語、契約条件は、ご連絡時にご相談ください。",
+              "Based in Tokyo, open to relocating.",
+              "東京在住です。転居を伴う勤務も歓迎します。",
             )}
           </p>
           <div className={styles.heroLinks}>

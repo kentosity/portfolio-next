@@ -45,12 +45,12 @@ export const siteContent: SiteContent = {
     }
   ],
   "introduction": {
-    "en": "I’m an AI Engineer building web products, data pipelines and tools for AI-assisted workflows.",
-    "ja": "AIエンジニアとして、Webプロダクト、データ連携、業務を支えるAIツールを開発しています。"
+    "en": "I’m an AI Engineer. I build web products, data pipelines and AI-assisted tools that make business workflows easier to run.",
+    "ja": "AIエンジニアの飯塚健杜です。Webプロダクト、データ連携、AIを活用した業務ツールを作り、仕事の流れを回しやすくしています。"
   },
   "about": {
     "en": [
-      "I build web products, data pipelines and tools that make business workflows easier to run. My work spans problem discovery, interface design, full-stack development and operations.",
+      "The people I build for are the ones who have to keep the work moving. I stay with it from the first problem, through the interface and the build, and into everyday operations.",
       "Since February 2026, I have worked as an AI Engineer at FalconeX Inc. For a hair salon chain client, I develop POS data integration, reporting applications and Windows report automation. For a retail client, I prepare security-product evaluations and AI/data advisory materials. I use AI-assisted development while keeping validation and failure handling explicit.",
       "From February to August 2026, I worked as a contract Full Stack Software Engineer for ZenCard Inc. on EpicPull, its online trading-card pack service. I developed authentication, payments, USDC wallet and card-buyback workflows, storefront features for the US and Hong Kong markets, and support for a staged Laravel-to-Next.js migration. The engagement ended when ZenCard Inc. shut down.",
       "At Generosity (May 2024–January 2026), I worked on LINE-connected reservation, ticketing and order-management systems. Reworking an event platform with AWS Lambda and DynamoDB lowered annual infrastructure cost.",
@@ -59,7 +59,7 @@ export const siteContent: SiteContent = {
       "I welcome conversations about engineering roles and client projects in web products, data integration and AI-assisted business automation. I enjoy understanding the workflow, building the solution and improving it with the people using it."
     ],
     "ja": [
-      "FalconeX Inc.のAIエンジニアです。Webプロダクト、データ連携、業務自動化を中心に、課題整理、UI設計、フルスタック開発、運用改善に取り組んでいます。",
+      "日々の仕事を回している人のために作っています。最初の課題から、画面、実装、日々の運用まで担当しています。",
       "2026年2月からFalconeX Inc.に勤務しています。美容室チェーン向けにPOSデータの分析基盤への連携、レポートアプリ、Windows上の帳票取得の自動化を開発。小売業のクライアント向けには、セキュリティ製品の比較検討やAI・データ活用の説明資料を作成しています。AI支援開発を活用しながら、入力の検証や失敗時の処理も設計しています。",
       "2026年2月から8月まで、株式会社ZenCardの業務委託として「エピックプル」を開発しました。認証、決済、USDCを扱うウォレット、カード買取機能に加え、米国・香港向けの利用者向け画面と、LaravelからNext.jsへの段階的な移行を担当しました。会社の閉鎖に伴い、契約を終了しました。",
       "Generosityには2024年5月から2026年1月まで在籍し、LINE連携の予約・整理券・注文管理システムを開発しました。イベント基盤をAWS LambdaとDynamoDBの構成へ再設計し、年間インフラ費を削減しました。",
@@ -385,8 +385,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The developed capabilities include full and date-window ingestion, Parquet staging, validated reporting, a React/Fastify dashboard and scheduled Windows exports with failure handling. The work is attributed to Kento through FalconeX Inc. for an anonymous salon-chain client.",
-        "ja": "全件・期間指定の取り込み、Parquetでの受け渡し、検証付きの集計、React／Fastifyの画面、失敗時の処理を含むWindowsの定期出力を開発しました。FalconeX Inc.で、美容室チェーン向けに担当した業務です。"
+        "en": "People reading the reports can import a complete POS export or a chosen date window. Missing or duplicate inputs are checked, and a scheduled Windows export continues after a failure.",
+        "ja": "レポートを見る人は、POS帳票を全件でも、期間を指定しても取り込めます。入力の欠落や重複は検証され、Windowsの定期出力は失敗したあとも続きます。"
       },
       "related": [
         "event-platform",
@@ -502,8 +502,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The reviewed record supports personal installations, streaming speech, synchronized captions, cancellation and playback handover.",
-        "ja": "確認済みの範囲は、個人環境への導入、音声のストリーミング、字幕の同期、キャンセル、再生の引き継ぎです。"
+        "en": "I can hear an agent response with captions that stay in time, stop playback when I need to, and let the next response take over.",
+        "ja": "エージェントの応答を、字幕を合わせながら聞けます。必要なときは再生を止め、次の応答へ切り替えられます。"
       },
       "related": [
         "subsidy-search-pilot",
@@ -621,8 +621,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The reworked platform lowered annual infrastructure cost while making reservation and check-in features reusable across events.",
-        "ja": "再設計した基盤により、年間インフラ費を削減し、予約とチェックインの機能をイベント間で再利用できるようにしました。"
+        "en": "I brought the annual infrastructure cost down, and reservation and check-in can be reused across events.",
+        "ja": "年間のインフラ費を下げ、予約とチェックインをイベントをまたいで再利用できるようにしました。"
       },
       "related": [
         "event-ticketing",
@@ -731,8 +731,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The implemented workflow connects a language-model conversation to queued search and source-linked explanations with server-side validation. The reviewed stage is a local prototype.",
-        "ja": "言語モデルとの対話、検索キュー、出典を示す説明を接続し、サーバー側でデータを検証する処理を実装しました。確認済みの段階はローカルプロトタイプです。"
+        "en": "A funding conversation can turn into search conditions and candidates a reader can check against the source. It runs locally for now, and the server checks the data in between.",
+        "ja": "資金の相談から、検索条件と、元の資料と照合できる候補までつなげられます。いまは手元で動く試作です。受け渡すデータはサーバー側で検証しています。"
       },
       "related": [
         "agent-coordination",
@@ -825,8 +825,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The reviewed local implementation retains tasks and handovers and includes restart recovery for uncertain dispatches.",
-        "ja": "確認したローカル実装は、タスクと引き継ぎの保存、結果が不明な処理の再起動後の復旧に対応しています。"
+        "en": "Tasks and handovers are still there after a coordinator change or a restart. Work whose result is unclear can be recovered after the restart.",
+        "ja": "担当が変わったあとや、再起動のあとでも、タスクと引き継ぎは残っています。結果が不明な処理は、再起動後に復旧できます。"
       },
       "related": [
         "subsidy-search-pilot",
@@ -921,8 +921,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The implementation includes Vue interfaces, a NestJS backend, queued issuance, persistent ticket state and LINE notifications.",
-        "ja": "Vueの画面、NestJSのバックエンド、発券キュー、チケット状態の保存、LINE通知を実装しました。"
+        "en": "When many people request tickets at once, issuance is queued so the requests don't collide. Each ticket's state is saved, and the result goes out on LINE.",
+        "ja": "チケットの申し込みが一度に集中しても、発券は順番に処理されてぶつかりません。チケットの状態は保存され、結果はLINEで届きます。"
       },
       "related": [
         "event-platform",
@@ -1038,8 +1038,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The reviewed work supports event administration, guest albums and venue displays at Introduction.",
-        "ja": "Introductionでの開発として、イベント管理、ゲスト向けアルバム、会場表示を確認しています。"
+        "en": "Venue staff can run the event, guests can look through their photos, and those photos can also be shown in the venue.",
+        "ja": "式場のスタッフはイベントを進められ、ゲストは自分たちの写真を見られます。同じ写真を会場でも表示できます。"
       },
       "related": [
         "ongy-viewer",
@@ -1148,8 +1148,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The theme implements project pages, editorial blocks, event-list fallback and inquiry focus handling.",
-        "ja": "事例ページ、編集用ブロック、見学会表示の切り替え、問い合わせ時のフォーカス移動を実装しました。"
+        "en": "Editors can keep project pages current. When no open house is scheduled, recent projects show instead, and the inquiry form moves focus to the field that needs a correction.",
+        "ja": "編集する人は、事例ページを自分で更新できます。見学会の予定がなければ直近の事例が表示され、問い合わせでは修正が必要な項目にフォーカスが移ります。"
       },
       "related": [
         "falconex-site",
@@ -1263,8 +1263,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The custom WordPress/PHP theme supports Markdown-driven pages, metadata validation and inquiry-field guidance.",
-        "ja": "WordPress／PHPの独自テーマに、Markdownからのページ生成、メタデータ検証、問い合わせの入力案内を実装しました。"
+        "en": "Company pages stay consistent because invalid or duplicate metadata is caught before publication. The inquiry form moves focus to the field that needs a correction.",
+        "ja": "会社ページは、公開前に不正なデータや重複を見つけるので、内容がずれにくくなります。問い合わせフォームは、修正が必要な項目へフォーカスを移します。"
       },
       "related": [
         "architecture-portfolio",
@@ -1357,8 +1357,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "The reviewed source implements document rendering, expiring links and limits on publication requests.",
-        "ja": "確認したソースには、文書の表示、有効期限付きリンク、公開リクエストの制限が実装されています。"
+        "en": "A rendered Markdown document can be shared with a link that expires, and requests to publish one stay within set limits.",
+        "ja": "表示したMarkdown文書を、期限のあるリンクで共有できます。公開リクエストには上限があります。"
       },
       "related": [
         "agent-coordination",
@@ -1460,15 +1460,15 @@ export const siteContent: SiteContent = {
       },
       "decisions": {
         "en": [
-          "The work spans interface design, frontend, backend and AWS deployment. The current reviewed public stack record identifies AWS."
+          "I took the work from interface design through the frontend, backend and the AWS deployment. The technology named in public for this prototype is AWS."
         ],
         "ja": [
-          "UI設計からフロントエンド、バックエンド、AWSへのデプロイまで担当しました。現時点で確認した公開用の技術情報はAWSです。"
+          "画面のデザインから、フロントエンド、バックエンド、AWSへのデプロイまで担当しました。公開している技術はAWSです。"
         ]
       },
       "results": {
-        "en": "The prototype implements story browsing and organization. Kento designed and developed the interface, frontend and backend at Introduction.",
-        "ja": "ストーリーの閲覧と整理を実装したプロトタイプです。Introductionで、画面のデザインとフロントエンド・バックエンドの開発を担当しました。"
+        "en": "People researching a business can browse Instagram stories and organize them in one place.",
+        "ja": "企業の調査をする人は、Instagramのストーリーを閲覧しながら、同じ画面で整理できます。"
       },
       "related": [
         "snap-photobooth",
@@ -1544,8 +1544,8 @@ export const siteContent: SiteContent = {
         ]
       },
       "results": {
-        "en": "Implemented authentication, checkout, USDC wallet and card-buyback workflows, Next.js/React storefront features for the US and Hong Kong markets, and compatibility support for a staged migration.",
-        "ja": "認証、決済、USDCを扱うウォレット、カード買取機能を実装しました。米国・香港向けの利用者向け画面と共通の画面部品を開発し、段階的な移行で必要な互換性維持や障害時の案内にも対応しました。"
+        "en": "Buyers can sign in, pay, use a USDC wallet and sell a card back on the US and Hong Kong storefronts. The staged move from Laravel to Next.js keeps the mobile API working, and shows a message when the backend is unavailable.",
+        "ja": "利用者は、米国と香港の画面で、ログインして支払い、USDCのウォレットを使い、カードの買取まで進められます。LaravelからNext.jsへ段階的に移してもモバイル向けAPIは動き、バックエンドが使えないときは案内が出ます。"
       },
       "stack": [
         {
