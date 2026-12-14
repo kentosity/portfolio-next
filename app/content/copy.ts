@@ -172,8 +172,8 @@ export const pageDescriptions: Record<string, Localized> = {
     ja: "飯塚健杜のAIツール、データ・業務システム、Webプロダクトを、担当したことと根拠とともに紹介します。",
   },
   about: {
-    en: "Kento Iizuka’s approach to organizing interfaces, services, data and operations.",
-    ja: "画面、サービス、データ、運用を整理する飯塚健杜の取り組みを紹介します。",
+    en: "I’m an AI Engineer. I build web products, data pipelines and AI-assisted tools that make business workflows easier to run.",
+    ja: "AIエンジニアの飯塚健杜です。Webプロダクト、データ連携、AIを活用した業務ツールを作り、仕事の流れを回しやすくしています。",
   },
   resume: {
     en: "Kento Iizuka’s engineering experience, selected projects, skills and education.",

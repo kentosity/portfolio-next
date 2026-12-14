@@ -28,7 +28,7 @@ PROJECTS = {
             "Pythonのサービスが音声を生成し、Swiftのプレーヤーが再生と単語ごとの字幕表示を担当します。音声生成と操作画面の役割を分けた構成です。",
             "プレーヤーにキャンセルと再生の引き継ぎを実装しました。音声の基盤には既存のHerdrとMLX／Kokoroを利用し、AI支援で個人の作業環境へ組み込んでいます。",
         ]),
-        "results": bilingual("The reviewed record supports personal installations, streaming speech, synchronized captions, cancellation and playback handover.", "確認済みの範囲は、個人環境への導入、音声のストリーミング、字幕の同期、キャンセル、再生の引き継ぎです。"),
+        "results": bilingual("I can hear an agent response with captions that stay in time, stop playback when I need to, and let the next response take over.", "エージェントの応答を、字幕を合わせながら聞けます。必要なときは再生を止め、次の応答へ切り替えられます。"),
         "related": ["subsidy-search-pilot", "agent-coordination"],
     },
     "subsidy-search-pilot": {
@@ -44,7 +44,7 @@ PROJECTS = {
             "TypeScript／Reactの画面から対話処理とPlaywrightの検索ワーカーを接続しています。検索の実行はキューを通り、対話画面とは別の処理経路を持ちます。",
             "サーバー側で検索条件、候補ID、出典の抜粋を検証します。対話と検索の間で受け渡すデータに、明確な検証の境界を設けています。",
         ]),
-        "results": bilingual("The implemented workflow connects a language-model conversation to queued search and source-linked explanations with server-side validation. The reviewed stage is a local prototype.", "言語モデルとの対話、検索キュー、出典を示す説明を接続し、サーバー側でデータを検証する処理を実装しました。確認済みの段階はローカルプロトタイプです。"),
+        "results": bilingual("A funding conversation can turn into search conditions and candidates a reader can check against the source. It runs locally for now, and the server checks the data in between.", "資金の相談から、検索条件と、元の資料と照合できる候補までつなげられます。いまは手元で動く試作です。受け渡すデータはサーバー側で検証しています。"),
         "related": ["agent-coordination", "local-speech"],
     },
     "agent-coordination": {
@@ -54,7 +54,7 @@ PROJECTS = {
         "problem": bilingual("Task state needs to survive coordinator changes and restarts, including dispatches whose outcome is uncertain.", "担当の変更や再起動をまたいでタスクの状態を保持し、実行結果が不明な処理を扱う必要があります。"),
         "workflow": bilingual(["Task / handover", "Transactional state + receipts", "Restart reconciliation"], ["タスク・引き継ぎ", "状態の保存・要求の記録", "再起動後の状態確認"]),
         "decisions": bilingual(["Transactional writes, request receipts and version checks protect stored task state. Dispatches with uncertain outcomes wait for reconciliation after restart."], ["トランザクション、要求の記録、バージョン検証で状態を管理します。再起動時に結果が不明な処理は、状態を確認するまで保留します。"]),
-        "results": bilingual("The reviewed local implementation retains tasks and handovers and includes restart recovery for uncertain dispatches.", "確認したローカル実装は、タスクと引き継ぎの保存、結果が不明な処理の再起動後の復旧に対応しています。"),
+        "results": bilingual("Tasks and handovers are still there after a coordinator change or a restart. Work whose result is unclear can be recovered after the restart.", "担当が変わったあとや、再起動のあとでも、タスクと引き継ぎは残っています。結果が不明な処理は、再起動後に復旧できます。"),
         "related": ["subsidy-search-pilot", "markdown-sharing"],
     },
     "markdown-sharing": {
@@ -64,7 +64,7 @@ PROJECTS = {
         "problem": bilingual("Sharing a rendered document needs storage, publication metadata and an expiry boundary.", "文書の共有には、本文の保存、公開情報の管理、有効期限の制御が必要です。"),
         "workflow": bilingual(["Markdown", "R2 document + D1 metadata", "Expiring share link"], ["Markdown文書", "R2に本文・D1に公開情報", "有効期限付きリンク"]),
         "decisions": bilingual(["R2 stores documents and D1 stores publication metadata. Size limits, rate limits, duplicate detection and expiry checks govern the sharing boundary."], ["R2に文書、D1に公開メタデータを保存します。サイズ・リクエスト数の制限、重複検出、有効期限の検証で共有を制御します。"]),
-        "results": bilingual("The reviewed source implements document rendering, expiring links and limits on publication requests.", "確認したソースには、文書の表示、有効期限付きリンク、公開リクエストの制限が実装されています。"),
+        "results": bilingual("A rendered Markdown document can be shared with a link that expires, and requests to publish one stay within set limits.", "表示したMarkdown文書を、期限のあるリンクで共有できます。公開リクエストには上限があります。"),
         "related": ["agent-coordination", "falconex-site"],
     },
     "event-platform": {
@@ -80,7 +80,7 @@ PROJECTS = {
             "予約とチェックインを機能ごとに分離しました。イベント設定とバリデーションを共通化し、繰り返し使う業務に共通の構成を与えています。",
             "AWS LambdaとDynamoDBを使う構成へ再設計し、アプリにはNuxtとTypeScriptを利用しました。分析用のデータ連携も整備しています。",
         ]),
-        "results": bilingual("The reworked platform lowered annual infrastructure cost while making reservation and check-in features reusable across events.", "再設計した基盤により、年間インフラ費を削減し、予約とチェックインの機能をイベント間で再利用できるようにしました。"),
+        "results": bilingual("I brought the annual infrastructure cost down, and reservation and check-in can be reused across events.", "年間のインフラ費を下げ、予約とチェックインをイベントをまたいで再利用できるようにしました。"),
         "related": ["event-ticketing", "salon-data-platform"],
     },
     "salon-data-platform": {
@@ -96,7 +96,7 @@ PROJECTS = {
             "抽出・取り込み・実行管理の役割を分けています。全件と期間指定の取り込みは、Parquet形式での受け渡しとBigQueryへの読み込みを使います。",
             "集計処理で入力の欠落・重複を検証します。Windows上の定期出力には失敗時の処理を組み込み、React／Fastifyでレポートを表示するアプリを開発しました。",
         ]),
-        "results": bilingual("The developed capabilities include full and date-window ingestion, Parquet staging, validated reporting, a React/Fastify dashboard and scheduled Windows exports with failure handling. The work is attributed to Kento through FalconeX Inc. for an anonymous salon-chain client.", "全件・期間指定の取り込み、Parquetでの受け渡し、検証付きの集計、React／Fastifyの画面、失敗時の処理を含むWindowsの定期出力を開発しました。FalconeX Inc.で、美容室チェーン向けに担当した業務です。"),
+        "results": bilingual("People reading the reports can import a complete POS export or a chosen date window. Missing or duplicate inputs are checked, and a scheduled Windows export continues after a failure.", "レポートを見る人は、POS帳票を全件でも、期間を指定しても取り込めます。入力の欠落や重複は検証され、Windowsの定期出力は失敗したあとも続きます。"),
         "related": ["event-platform", "event-ticketing"],
     },
     "event-ticketing": {
@@ -106,7 +106,7 @@ PROJECTS = {
         "problem": bilingual("Ticket-release time creates competing issuance requests that need coordinated processing and stored ticket state.", "チケット公開時に集中する発券要求を処理し、チケットの状態を保存する必要がありました。"),
         "workflow": bilingual(["Ticket request", "BullMQ / Redis worker", "MySQL state + LINE notification"], ["発券要求", "BullMQ・Redisのワーカー", "MySQLへ保存・LINE通知"]),
         "decisions": bilingual(["Producer and worker paths separate request acceptance from ticket issuance. BullMQ/Redis queues connect them, and Prisma/MySQL retain ticket state."], ["要求を受け付ける処理と発券ワーカーを分離しました。BullMQ／Redisのキューで接続し、Prisma／MySQLでチケットの状態を保存します。"]),
-        "results": bilingual("The implementation includes Vue interfaces, a NestJS backend, queued issuance, persistent ticket state and LINE notifications.", "Vueの画面、NestJSのバックエンド、発券キュー、チケット状態の保存、LINE通知を実装しました。"),
+        "results": bilingual("When many people request tickets at once, issuance is queued so the requests don't collide. Each ticket's state is saved, and the result goes out on LINE.", "チケットの申し込みが一度に集中しても、発券は順番に処理されてぶつかりません。チケットの状態は保存され、結果はLINEで届きます。"),
         "related": ["event-platform", "agent-coordination"],
     },
     "snap-photobooth": {
@@ -116,7 +116,7 @@ PROJECTS = {
         "problem": bilingual("Venue staff and wedding guests need different interfaces connected to the same photobooth event and captured photos.", "式場スタッフと結婚式のゲストが、同じイベントと撮影写真をそれぞれの画面で扱う必要がありました。"),
         "workflow": bilingual(["Staff event settings", "Firebase + Salsa API", "Guest album + venue display"], ["スタッフのイベント設定", "Firebase・Salsa API", "ゲストのアルバム・会場表示"]),
         "decisions": bilingual(["Event settings, guest albums and venue displays form connected applications. Next.js and Firebase connect these interfaces with the Salsa API."], ["イベント設定、ゲスト向けアルバム、会場表示を連携するアプリとして実装しました。Next.jsとFirebaseを使い、Salsa APIと接続しています。"]),
-        "results": bilingual("The reviewed work supports event administration, guest albums and venue displays at Introduction.", "Introductionでの開発として、イベント管理、ゲスト向けアルバム、会場表示を確認しています。"),
+        "results": bilingual("Venue staff can run the event, guests can look through their photos, and those photos can also be shown in the venue.", "式場のスタッフはイベントを進められ、ゲストは自分たちの写真を見られます。同じ写真を会場でも表示できます。"),
         "related": ["ongy-viewer", "architecture-portfolio"],
     },
     "architecture-portfolio": {
@@ -126,7 +126,7 @@ PROJECTS = {
         "problem": bilingual("An architecture portfolio needs expressive project pages that editors can keep up to date, including open-house listings and inquiries.", "建築事例を伝えるページを継続して更新し、見学会の案内と問い合わせにつなぐ必要がありました。"),
         "workflow": bilingual(["Editorial blocks", "WordPress / Sage theme", "Projects + inquiries"], ["編集用ブロック", "WordPress・Sageテーマ", "事例紹介・問い合わせ"]),
         "decisions": bilingual(["Custom PHP/Blade blocks support the editorial workflow. The open-house listing falls back to recent events, and a pausable hero respects reduced-motion settings."], ["PHP／Bladeのカスタムブロックで編集を支えます。見学会の予定がない場合は直近の事例を表示し、ヒーロー表示は一時停止と動きを減らす設定に対応します。"]),
-        "results": bilingual("The theme implements project pages, editorial blocks, event-list fallback and inquiry focus handling.", "事例ページ、編集用ブロック、見学会表示の切り替え、問い合わせ時のフォーカス移動を実装しました。"),
+        "results": bilingual("Editors can keep project pages current. When no open house is scheduled, recent projects show instead, and the inquiry form moves focus to the field that needs a correction.", "編集する人は、事例ページを自分で更新できます。見学会の予定がなければ直近の事例が表示され、問い合わせでは修正が必要な項目にフォーカスが移ります。"),
         "related": ["falconex-site", "snap-photobooth"],
     },
     "falconex-site": {
@@ -136,7 +136,7 @@ PROJECTS = {
         "problem": bilingual("Company pages and inquiry interactions need a maintainable shared content structure and clear validation.", "会社情報と問い合わせを共通の構成で管理し、入力やページ情報を検証する必要がありました。"),
         "workflow": bilingual(["Markdown content", "Metadata validation + PHP theme", "Company pages + inquiries"], ["Markdownの内容", "メタデータ検証・PHPテーマ", "会社ページ・問い合わせ"]),
         "decisions": bilingual(["The theme validates invalid or duplicate metadata before page generation. JavaScript form errors move focus to inquiry fields that need correction."], ["ページ生成時に不正・重複するメタデータを検出します。問い合わせフォームはJavaScriptでエラーを表示し、修正が必要な項目へフォーカスを移します。"]),
-        "results": bilingual("The custom WordPress/PHP theme supports Markdown-driven pages, metadata validation and inquiry-field guidance.", "WordPress／PHPの独自テーマに、Markdownからのページ生成、メタデータ検証、問い合わせの入力案内を実装しました。"),
+        "results": bilingual("Company pages stay consistent because invalid or duplicate metadata is caught before publication. The inquiry form moves focus to the field that needs a correction.", "会社ページは、公開前に不正なデータや重複を見つけるので、内容がずれにくくなります。問い合わせフォームは、修正が必要な項目へフォーカスを移します。"),
         "related": ["architecture-portfolio", "markdown-sharing"],
     },
     "ongy-viewer": {
@@ -145,8 +145,8 @@ PROJECTS = {
         "stage": bilingual("Research prototype at Introduction", "Introductionでの調査用プロトタイプ"),
         "problem": bilingual("Business research needed an interface for browsing and organizing Instagram stories.", "企業の調査業務で、Instagramストーリーを閲覧・整理する画面が必要でした。"),
         "workflow": bilingual(["Research task", "Story browsing + organization", "AWS deployment"], ["調査の目的", "ストーリーの閲覧・整理", "AWSへデプロイ"]),
-        "decisions": bilingual(["The work spans interface design, frontend, backend and AWS deployment. The current reviewed public stack record identifies AWS."], ["UI設計からフロントエンド、バックエンド、AWSへのデプロイまで担当しました。現時点で確認した公開用の技術情報はAWSです。"]),
-        "results": bilingual("The prototype implements story browsing and organization. Kento's contribution was student intern/part-time design and full-stack development at Introduction.", "ストーリーの閲覧と整理を実装しました。在学中にIntroductionのインターン・アルバイトとして、デザインとフルスタック開発を担当したプロトタイプです。"),
+        "decisions": bilingual(["I took the work from interface design through the frontend, backend and the AWS deployment. The technology named in public for this prototype is AWS."], ["画面のデザインから、フロントエンド、バックエンド、AWSへのデプロイまで担当しました。公開している技術はAWSです。"]),
+        "results": bilingual("People researching a business can browse Instagram stories and organize them in one place.", "企業の調査をする人は、Instagramのストーリーを閲覧しながら、同じ画面で整理できます。"),
         "related": ["snap-photobooth", "architecture-portfolio"],
     },
 }
@@ -255,7 +255,7 @@ def project_profile(profile, revision):
             "email": "kento.iizuka@icloud.com", "origin": profile["links"]["portfolio"],
         },
         "links": [{"label": label, "url": profile["links"][key]} for key, label in [("github", "GitHub"), ("linkedin", "LinkedIn"), ("wantedly", "Wantedly"), ("lapras", "LAPRAS")]],
-        "introduction": bilingual("I build web products, data pipelines and tools for AI-assisted workflows.", "Webプロダクト、データ連携、業務を支えるAIツールをつくっています。"),
+        "introduction": bilingual("I’m an AI Engineer. I build web products, data pipelines and AI-assisted tools that make business workflows easier to run.", "AIエンジニアの飯塚健杜です。Webプロダクト、データ連携、AIを活用した業務ツールを作り、仕事の流れを回しやすくしています。"),
         "about": profile["about"],
         "experience": [{"id": item["id"], "company": item["company"], "title": item["title"], "period": item["display_period"], "summary": item["summary"], "bullets": item["bullets"]} for item in profile["experience"]],
         "skills": [{"title": bilingual(item["group"], item["group_ja"]), "items": bilingual(item["items"], [profile["technical_labels_ja"].get(name, name) for name in item["items"]])} for item in profile["skills"]],

@@ -8,12 +8,12 @@
     "ja": "AIエンジニア"
   },
   "introduction": {
-    "en": "I’m an AI Engineer building web products, data pipelines and tools for AI-assisted workflows.",
-    "ja": "AIエンジニアとして、Webプロダクト、データ連携、業務を支えるAIツールを開発しています。"
+    "en": "I’m an AI Engineer. I build web products, data pipelines and AI-assisted tools that make business workflows easier to run.",
+    "ja": "AIエンジニアの飯塚健杜です。Webプロダクト、データ連携、AIを活用した業務ツールを作り、仕事の流れを回しやすくしています。"
   },
   "about": {
     "en": [
-      "I build web products, data pipelines and tools that make business workflows easier to run. My work spans problem discovery, interface design, full-stack development and operations.",
+      "The people I build for are the ones who have to keep the work moving. I stay with it from the first problem, through the interface and the build, and into everyday operations.",
       "Since February 2026, I have worked as an AI Engineer at FalconeX Inc. For a hair salon chain client, I develop POS data integration, reporting applications and Windows report automation. For a retail client, I prepare security-product evaluations and AI/data advisory materials. I use AI-assisted development while keeping validation and failure handling explicit.",
       "From February to August 2026, I worked as a contract Full Stack Software Engineer for ZenCard Inc. on EpicPull, its online trading-card pack service. I developed authentication, payments, USDC wallet and card-buyback workflows, storefront features for the US and Hong Kong markets, and support for a staged Laravel-to-Next.js migration. The engagement ended when ZenCard Inc. shut down.",
       "At Generosity (May 2024–January 2026), I worked on LINE-connected reservation, ticketing and order-management systems. Reworking an event platform with AWS Lambda and DynamoDB lowered annual infrastructure cost.",
@@ -22,7 +22,7 @@
       "I welcome conversations about engineering roles and client projects in web products, data integration and AI-assisted business automation. I enjoy understanding the workflow, building the solution and improving it with the people using it."
     ],
     "ja": [
-      "FalconeX Inc.のAIエンジニアです。Webプロダクト、データ連携、業務自動化を中心に、課題整理、UI設計、フルスタック開発、運用改善に取り組んでいます。",
+      "日々の仕事を回している人のために作っています。最初の課題から、画面、実装、日々の運用まで担当しています。",
       "2026年2月からFalconeX Inc.に勤務しています。美容室チェーン向けにPOSデータの分析基盤への連携、レポートアプリ、Windows上の帳票取得の自動化を開発。小売業のクライアント向けには、セキュリティ製品の比較検討やAI・データ活用の説明資料を作成しています。AI支援開発を活用しながら、入力の検証や失敗時の処理も設計しています。",
       "2026年2月から8月まで、株式会社ZenCardの業務委託として「エピックプル」を開発しました。認証、決済、USDCを扱うウォレット、カード買取機能に加え、米国・香港向けの利用者向け画面と、LaravelからNext.jsへの段階的な移行を担当しました。会社の閉鎖に伴い、契約を終了しました。",
       "Generosityには2024年5月から2026年1月まで在籍し、LINE連携の予約・整理券・注文管理システムを開発しました。イベント基盤をAWS LambdaとDynamoDBの構成へ再設計し、年間インフラ費を削減しました。",
@@ -143,8 +143,8 @@
         "ja": "デザイン・フルスタック開発"
       },
       "results": {
-        "en": "The prototype implements story browsing and organization. Kento designed and developed the interface, frontend and backend at Introduction.",
-        "ja": "ストーリーの閲覧と整理を実装したプロトタイプです。Introductionで、画面のデザインとフロントエンド・バックエンドの開発を担当しました。"
+        "en": "People researching a business can browse Instagram stories and organize them in one place.",
+        "ja": "企業の調査をする人は、Instagramのストーリーを閲覧しながら、同じ画面で整理できます。"
       }
     }
   },
@@ -209,8 +209,8 @@
         ]
       },
       "results": {
-        "en": "Implemented authentication, checkout, USDC wallet and card-buyback workflows, Next.js/React storefront features for the US and Hong Kong markets, and compatibility support for a staged migration.",
-        "ja": "認証、決済、USDCを扱うウォレット、カード買取機能を実装しました。米国・香港向けの利用者向け画面と共通の画面部品を開発し、段階的な移行で必要な互換性維持や障害時の案内にも対応しました。"
+        "en": "Buyers can sign in, pay, use a USDC wallet and sell a card back on the US and Hong Kong storefronts. The staged move from Laravel to Next.js keeps the mobile API working, and shows a message when the backend is unavailable.",
+        "ja": "利用者は、米国と香港の画面で、ログインして支払い、USDCのウォレットを使い、カードの買取まで進められます。LaravelからNext.jsへ段階的に移してもモバイル向けAPIは動き、バックエンドが使えないときは案内が出ます。"
       },
       "stack": [
         {
