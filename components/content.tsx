@@ -184,10 +184,7 @@ export function Education({ locale }: { locale: Locale }) {
 export function SiteFooter({ locale }: { locale: Locale }) {
   return (
     <footer className="site-footer">
-      <p>
-        {siteContent.identity.name[locale]} ·{" "}
-        {siteContent.identity.location[locale]}
-      </p>
+      <p>{siteContent.identity.location[locale]}</p>
       <nav aria-label={locale === "en" ? "Footer" : "フッター"}>
         <Link href={`/${locale}/work-together`}>{copy[locale].work}</Link>
         <Link href={`/${locale}/resume`}>{copy[locale].resume}</Link>

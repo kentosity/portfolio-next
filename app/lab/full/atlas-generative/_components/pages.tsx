@@ -93,9 +93,7 @@ export function PortfolioShell({
       </header>
       <main id="main">{children}</main>
       <footer className={styles.footer}>
-        <p>
-          {profile.identity.name[locale]} · {profile.identity.location[locale]}
-        </p>
+        <p>{profile.identity.location[locale]}</p>
         <Link href={route(locale, "/work-together")}>
           {text(locale, "Work together", "開発のご相談")}
         </Link>
