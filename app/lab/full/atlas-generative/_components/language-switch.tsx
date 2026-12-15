@@ -16,7 +16,6 @@ export function PortfolioLanguageSwitch({
       <PortfolioLanguageLink href={`${route("en", path)}${query}`} locale="en" isCurrent={locale === "en"}>
         EN
       </PortfolioLanguageLink>
-      <span aria-hidden="true">/</span>
       <PortfolioLanguageLink href={`${route("ja", path)}${query}`} locale="ja" isCurrent={locale === "ja"}>
         JP
       </PortfolioLanguageLink>

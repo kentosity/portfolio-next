@@ -17,7 +17,7 @@ async function checkSwitch(page, locale) {
   await page.evaluate(() => scrollTo(0, 0));
   const header = page.locator("header").first();
   const languages = header.getByRole("navigation", { name: locale === "en" ? "Language" : "言語", exact: true });
-  assert.equal((await languages.innerText()).replace(/\s/g, ""), "EN/JP");
+  assert.equal((await languages.innerText()).replace(/\s/g, ""), "ENJP");
   assert.deepEqual(await languages.getByRole("link").allTextContents(), ["EN", "JP"]);
   const active = languages.locator('[aria-current="true"]');
   assert.equal(await active.innerText(), locale === "en" ? "EN" : "JP");
